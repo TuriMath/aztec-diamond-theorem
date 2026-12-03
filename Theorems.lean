@@ -2,3 +2,4 @@
 import Theorems.AztecDiamond.A
 import Theorems.AztecDiamond.B
 import Theorems.AztecDiamond.Equiv
+import Theorems.AztecDiamond.Proof

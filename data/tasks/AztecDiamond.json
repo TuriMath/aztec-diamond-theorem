@@ -1,0 +1,14 @@
+{
+  "slug": "AztecDiamond",
+  "issue": "TuriMath/aztec-diamond-theorem#1",
+  "tier": 3,
+  "source": "Wikipedia, \"Aztec diamond\"; Elkies–Kuperberg–Larsen–Propp, J. Algebraic Combin. 1 (1992)",
+  "statement_provenance": "blind-double",
+  "verdict": "proved",
+  "attempts": {"formalize_rounds": 1, "equiv": 1, "prove": 1},
+  "mathlib_lemmas": ["Finset.card_nbij'", "Finset.card_bij", "Finset.card_eq_sum_card_fiberwise", "Fintype.card_piFinset", "Finset.sum_nbij'", "Finset.prod_pow_eq_pow_sum", "Finset.card_sdiff_of_subset", "Nat.pow_left_injective"],
+  "calibration": false,
+  "toolchain": "leanprover/lean4:v4.36.0",
+  "mathlib_rev": "fc4f59e577feb1a4956671bc04ac18aaaf8cd842",
+  "notes": "Proved via a complementation argument rather than condensation/shuffling/LGV: tilings of AD(m) and AD(m-1) are both segment choices at the m^2 lattice points of parity m-1; complementing the covered-quadrant pattern at each point maps AD(m-1) patterns to AD(m) patterns, and the local identity g(Y^c)^2 * 2^|Y| = 4 g(Y)^2 plus |AD(k)| = 2k(k+1) gives T(m) = 2^m T(m-1). Pure finset counting, about 520 lines, no new axioms."
+}
