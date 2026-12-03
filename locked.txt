@@ -1,1 +1,4 @@
 # sha256  path. Statements locked after their A<->B PR merged. Lines are only ever added (scripts/gate.py, check 6).
+c84c8cdd51464f0395eeaba0f10856a413da64c62467abba93d37129b964d92a  Theorems/AztecDiamond/A.lean
+d441db226de2f68325906e5eadcf6398703d2c0eacdc0b6e107708b104587f7d  Theorems/AztecDiamond/B.lean
+738accff3aa44fb1d9a171921cc6e45034a6a1d8b779c5500fe40035840d75bc  Theorems/AztecDiamond/Equiv.lean
